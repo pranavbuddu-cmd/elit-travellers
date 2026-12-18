@@ -1,0 +1,109 @@
+export interface CatalogPlace {
+  id: string;
+  name: string;
+  stateOrRegion: string;
+  country: string;
+  isIndia: boolean;
+  lat: number;
+  lng: number;
+  category: 'Beach' | 'Mountain' | 'Heritage' | 'Metro' | 'Island' | 'Spiritual' | 'Wildlife' | 'Nature';
+  bestMonths: string;
+  avgDailyInr: number;
+  avgDailyUsd: number;
+  highlights: string[];
+}
+
+export const PLACES_CATALOG: CatalogPlace[] = [
+  // India — Andhra Pradesh & Telangana
+  { id: 'nellore', name: 'Nellore', stateOrRegion: 'Andhra Pradesh', country: 'India', isIndia: true, lat: 14.4426, lng: 79.9865, category: 'Heritage', bestMonths: 'Nov - Feb', avgDailyInr: 1800, avgDailyUsd: 22, highlights: ['Mypadu Beach', 'Pulicat Lake', 'Sri Ranganathaswamy Temple', 'Udayagiri Fort'] },
+  { id: 'tirupati', name: 'Tirupati', stateOrRegion: 'Andhra Pradesh', country: 'India', isIndia: true, lat: 13.6288, lng: 79.4192, category: 'Spiritual', bestMonths: 'Sep - Mar', avgDailyInr: 2100, avgDailyUsd: 25, highlights: ['Tirumala Venkateswara Temple', 'Talakona Waterfalls', 'Chandragiri Fort'] },
+  { id: 'visakhapatnam', name: 'Visakhapatnam (Vizag)', stateOrRegion: 'Andhra Pradesh', country: 'India', isIndia: true, lat: 17.6868, lng: 83.2185, category: 'Beach', bestMonths: 'Oct - Mar', avgDailyInr: 2500, avgDailyUsd: 30, highlights: ['RK Beach', 'Araku Valley', 'Kailasagiri', 'INS Kurusura Submarine Museum'] },
+  { id: 'vijayawada', name: 'Vijayawada', stateOrRegion: 'Andhra Pradesh', country: 'India', isIndia: true, lat: 16.5062, lng: 80.6480, category: 'Heritage', bestMonths: 'Oct - Feb', avgDailyInr: 2000, avgDailyUsd: 24, highlights: ['Kanaka Durga Temple', 'Prakasam Barrage', 'Undavalli Caves'] },
+  { id: 'hyderabad', name: 'Hyderabad', stateOrRegion: 'Telangana', country: 'India', isIndia: true, lat: 17.3850, lng: 78.4867, category: 'Metro', bestMonths: 'Oct - Mar', avgDailyInr: 3200, avgDailyUsd: 38, highlights: ['Charminar', 'Golconda Fort', 'Hussain Sagar', 'Ramoji Film City'] },
+  { id: 'warangal', name: 'Warangal', stateOrRegion: 'Telangana', country: 'India', isIndia: true, lat: 17.9689, lng: 79.5941, category: 'Heritage', bestMonths: 'Oct - Feb', avgDailyInr: 1900, avgDailyUsd: 23, highlights: ['Ramappa Temple', 'Thousand Pillar Temple', 'Warangal Fort'] },
+
+  // India — Goa, Karnataka, Kerala, Tamil Nadu, Puducherry
+  { id: 'goa', name: 'Goa', stateOrRegion: 'Goa', country: 'India', isIndia: true, lat: 15.2993, lng: 74.1240, category: 'Beach', bestMonths: 'Nov - Feb', avgDailyInr: 3400, avgDailyUsd: 41, highlights: ['Baga & Calangute', 'Palolem Beach', 'Fort Aguada', 'Dudhsagar Falls', 'Fontainhas'] },
+  { id: 'north-goa', name: 'North Goa (Calangute / Anjuna)', stateOrRegion: 'Goa', country: 'India', isIndia: true, lat: 15.5494, lng: 73.7535, category: 'Beach', bestMonths: 'Nov - Mar', avgDailyInr: 3500, avgDailyUsd: 42, highlights: ['Anjuna Flea Market', 'Chapora Fort', 'Vagator Cliffs', 'Baga Nightlife'] },
+  { id: 'south-goa', name: 'South Goa (Palolem / Colva)', stateOrRegion: 'Goa', country: 'India', isIndia: true, lat: 15.0100, lng: 74.0232, category: 'Beach', bestMonths: 'Nov - Mar', avgDailyInr: 3600, avgDailyUsd: 43, highlights: ['Palolem Bay', 'Agonda Beach', 'Butterfly Beach', 'Cabo de Rama'] },
+  { id: 'bengaluru', name: 'Bengaluru', stateOrRegion: 'Karnataka', country: 'India', isIndia: true, lat: 12.9716, lng: 77.5946, category: 'Metro', bestMonths: 'Year-round', avgDailyInr: 3500, avgDailyUsd: 42, highlights: ['Lalbagh Botanical Garden', 'Cubbon Park', 'Bangalore Palace', 'Nandi Hills'] },
+  { id: 'coorg', name: 'Coorg (Kodagu)', stateOrRegion: 'Karnataka', country: 'India', isIndia: true, lat: 12.3375, lng: 75.8069, category: 'Nature', bestMonths: 'Oct - Mar', avgDailyInr: 3200, avgDailyUsd: 38, highlights: ['Abbey Falls', 'Raja Seat', 'Dubare Elephant Camp', 'Coffee Estates'] },
+  { id: 'hampi', name: 'Hampi', stateOrRegion: 'Karnataka', country: 'India', isIndia: true, lat: 15.3350, lng: 76.4600, category: 'Heritage', bestMonths: 'Oct - Feb', avgDailyInr: 2200, avgDailyUsd: 26, highlights: ['Virupaksha Temple', 'Vittala Stone Chariot', 'Matanga Hill', 'Tungabhadra Coracle'] },
+  { id: 'gokarna', name: 'Gokarna', stateOrRegion: 'Karnataka', country: 'India', isIndia: true, lat: 14.5479, lng: 74.3188, category: 'Beach', bestMonths: 'Oct - Mar', avgDailyInr: 2300, avgDailyUsd: 28, highlights: ['Om Beach', 'Kudle Beach', 'Half Moon Beach Trek', 'Mahabaleshwar Temple'] },
+  { id: 'mysuru', name: 'Mysuru', stateOrRegion: 'Karnataka', country: 'India', isIndia: true, lat: 12.2958, lng: 76.6394, category: 'Heritage', bestMonths: 'Oct - Mar', avgDailyInr: 2500, avgDailyUsd: 30, highlights: ['Mysore Palace', 'Chamundi Hills', 'Brindavan Gardens'] },
+  { id: 'kochi', name: 'Kochi', stateOrRegion: 'Kerala', country: 'India', isIndia: true, lat: 9.9312, lng: 76.2673, category: 'Heritage', bestMonths: 'Oct - Mar', avgDailyInr: 2900, avgDailyUsd: 35, highlights: ['Fort Kochi', 'Chinese Fishing Nets', 'Mattancherry Palace', 'Marine Drive'] },
+  { id: 'munnar', name: 'Munnar', stateOrRegion: 'Kerala', country: 'India', isIndia: true, lat: 10.0889, lng: 77.0595, category: 'Mountain', bestMonths: 'Sep - Mar', avgDailyInr: 3100, avgDailyUsd: 37, highlights: ['Eravikulam National Park', 'Tea Museum', 'Mattupetty Dam', 'Top Station'] },
+  { id: 'alleppey', name: 'Alleppey (Alappuzha)', stateOrRegion: 'Kerala', country: 'India', isIndia: true, lat: 9.4981, lng: 76.3388, category: 'Nature', bestMonths: 'Nov - Feb', avgDailyInr: 3800, avgDailyUsd: 46, highlights: ['Backwater Houseboats', 'Marari Beach', 'Vembanad Lake'] },
+  { id: 'wayanad', name: 'Wayanad', stateOrRegion: 'Kerala', country: 'India', isIndia: true, lat: 11.6854, lng: 76.1320, category: 'Wildlife', bestMonths: 'Oct - May', avgDailyInr: 3000, avgDailyUsd: 36, highlights: ['Chembra Peak', 'Edakkal Caves', 'Banasura Sagar Dam'] },
+  { id: 'chennai', name: 'Chennai', stateOrRegion: 'Tamil Nadu', country: 'India', isIndia: true, lat: 13.0827, lng: 80.2707, category: 'Metro', bestMonths: 'Nov - Feb', avgDailyInr: 2900, avgDailyUsd: 35, highlights: ['Marina Beach', 'Kapaleeshwarar Temple', 'Mahabalipuram', 'Mylapore'] },
+  { id: 'ooty', name: 'Ooty (Udhagamandalam)', stateOrRegion: 'Tamil Nadu', country: 'India', isIndia: true, lat: 11.4102, lng: 76.6950, category: 'Mountain', bestMonths: 'Oct - Jun', avgDailyInr: 2800, avgDailyUsd: 34, highlights: ['Nilgiri Mountain Railway', 'Botanical Gardens', 'Doddabetta Peak', 'Ooty Lake'] },
+  { id: 'kodaikanal', name: 'Kodaikanal', stateOrRegion: 'Tamil Nadu', country: 'India', isIndia: true, lat: 10.2381, lng: 77.4892, category: 'Mountain', bestMonths: 'Oct - Jun', avgDailyInr: 2700, avgDailyUsd: 32, highlights: ['Kodaikanal Lake', 'Coaker Walk', 'Pillar Rocks', 'Pine Forest'] },
+  { id: 'madurai', name: 'Madurai', stateOrRegion: 'Tamil Nadu', country: 'India', isIndia: true, lat: 9.9252, lng: 78.1198, category: 'Spiritual', bestMonths: 'Oct - Mar', avgDailyInr: 2200, avgDailyUsd: 26, highlights: ['Meenakshi Amman Temple', 'Thirumalai Nayakkar Palace', 'Gandhi Museum'] },
+  { id: 'rameswaram', name: 'Rameswaram', stateOrRegion: 'Tamil Nadu', country: 'India', isIndia: true, lat: 9.2876, lng: 79.3129, category: 'Spiritual', bestMonths: 'Oct - Apr', avgDailyInr: 2100, avgDailyUsd: 25, highlights: ['Ramanathaswamy Temple', 'Dhanushkodi', 'Pamban Bridge'] },
+  { id: 'pondicherry', name: 'Puducherry (Pondicherry)', stateOrRegion: 'Puducherry', country: 'India', isIndia: true, lat: 11.9416, lng: 79.8083, category: 'Beach', bestMonths: 'Oct - Mar', avgDailyInr: 2800, avgDailyUsd: 34, highlights: ['White Town French Quarter', 'Promenade Beach', 'Auroville', 'Paradise Beach'] },
+
+  // India — West & Central
+  { id: 'mumbai', name: 'Mumbai', stateOrRegion: 'Maharashtra', country: 'India', isIndia: true, lat: 19.0760, lng: 72.8777, category: 'Metro', bestMonths: 'Nov - Feb', avgDailyInr: 4200, avgDailyUsd: 50, highlights: ['Gateway of India', 'Marine Drive', 'Elephanta Caves', 'Bandra Bandstand'] },
+  { id: 'pune', name: 'Pune', stateOrRegion: 'Maharashtra', country: 'India', isIndia: true, lat: 18.5204, lng: 73.8567, category: 'Metro', bestMonths: 'Oct - Mar', avgDailyInr: 2900, avgDailyUsd: 35, highlights: ['Shaniwar Wada', 'Aga Khan Palace', 'Sinhagad Fort', 'Lonavala'] },
+  { id: 'lonavala', name: 'Lonavala', stateOrRegion: 'Maharashtra', country: 'India', isIndia: true, lat: 18.7557, lng: 73.4091, category: 'Mountain', bestMonths: 'Jun - Mar', avgDailyInr: 3100, avgDailyUsd: 37, highlights: ['Tiger Point', 'Karla & Bhaja Caves', 'Bhushi Dam'] },
+  { id: 'mahabaleshwar', name: 'Mahabaleshwar', stateOrRegion: 'Maharashtra', country: 'India', isIndia: true, lat: 17.9307, lng: 73.6477, category: 'Mountain', bestMonths: 'Oct - Jun', avgDailyInr: 3200, avgDailyUsd: 38, highlights: ['Venna Lake', 'Arthur Seat', 'Pratapgad Fort', 'Strawberry Farms'] },
+  { id: 'jaipur', name: 'Jaipur', stateOrRegion: 'Rajasthan', country: 'India', isIndia: true, lat: 26.9124, lng: 75.7873, category: 'Heritage', bestMonths: 'Oct - Mar', avgDailyInr: 3100, avgDailyUsd: 37, highlights: ['Amber Fort', 'Hawa Mahal', 'City Palace', 'Nahargarh Sunset'] },
+  { id: 'udaipur', name: 'Udaipur', stateOrRegion: 'Rajasthan', country: 'India', isIndia: true, lat: 24.5854, lng: 73.7125, category: 'Heritage', bestMonths: 'Sep - Mar', avgDailyInr: 3500, avgDailyUsd: 42, highlights: ['Lake Pichola', 'City Palace', 'Jag Mandir', 'Sajjangarh Monsoon Palace'] },
+  { id: 'jodhpur', name: 'Jodhpur', stateOrRegion: 'Rajasthan', country: 'India', isIndia: true, lat: 26.2389, lng: 73.0243, category: 'Heritage', bestMonths: 'Oct - Mar', avgDailyInr: 2800, avgDailyUsd: 34, highlights: ['Mehrangarh Fort', 'Blue City Old Streets', 'Umaid Bhawan'] },
+  { id: 'jaisalmer', name: 'Jaisalmer', stateOrRegion: 'Rajasthan', country: 'India', isIndia: true, lat: 26.9157, lng: 70.9083, category: 'Heritage', bestMonths: 'Oct - Mar', avgDailyInr: 3000, avgDailyUsd: 36, highlights: ['Jaisalmer Fort', 'Sam Sand Dunes', 'Patwon Ki Haveli'] },
+  { id: 'ahmedabad', name: 'Ahmedabad', stateOrRegion: 'Gujarat', country: 'India', isIndia: true, lat: 23.0225, lng: 72.5714, category: 'Heritage', bestMonths: 'Nov - Feb', avgDailyInr: 2700, avgDailyUsd: 32, highlights: ['Sabarmati Ashram', 'Adalaj Stepwell', 'Sabarmati Riverfront'] },
+  { id: 'rann-of-kutch', name: 'Rann of Kutch', stateOrRegion: 'Gujarat', country: 'India', isIndia: true, lat: 23.7337, lng: 69.8597, category: 'Nature', bestMonths: 'Nov - Feb', avgDailyInr: 3600, avgDailyUsd: 43, highlights: ['White Salt Desert', 'Rann Utsav', 'Kala Dungar'] },
+  { id: 'indore', name: 'Indore', stateOrRegion: 'Madhya Pradesh', country: 'India', isIndia: true, lat: 22.7196, lng: 75.8577, category: 'Metro', bestMonths: 'Oct - Mar', avgDailyInr: 2400, avgDailyUsd: 29, highlights: ['Sarafa Bazaar', 'Rajwada Palace', 'Mandu'] },
+  { id: 'khajuraho', name: 'Khajuraho', stateOrRegion: 'Madhya Pradesh', country: 'India', isIndia: true, lat: 24.8318, lng: 79.9199, category: 'Heritage', bestMonths: 'Oct - Mar', avgDailyInr: 2600, avgDailyUsd: 31, highlights: ['Western Group of Temples', 'Raneh Falls', 'Panna Tiger Reserve'] },
+
+  // India — North, Himalayas, East, Islands
+  { id: 'delhi', name: 'New Delhi', stateOrRegion: 'Delhi NCR', country: 'India', isIndia: true, lat: 28.6139, lng: 77.2090, category: 'Metro', bestMonths: 'Oct - Mar', avgDailyInr: 3600, avgDailyUsd: 43, highlights: ['Red Fort', 'Qutub Minar', 'Humayun Tomb', 'India Gate', 'Chandni Chowk'] },
+  { id: 'agra', name: 'Agra', stateOrRegion: 'Uttar Pradesh', country: 'India', isIndia: true, lat: 27.1767, lng: 78.0081, category: 'Heritage', bestMonths: 'Oct - Mar', avgDailyInr: 2700, avgDailyUsd: 32, highlights: ['Taj Mahal', 'Agra Fort', 'Fatehpur Sikri', 'Mehtab Bagh'] },
+  { id: 'varanasi', name: 'Varanasi', stateOrRegion: 'Uttar Pradesh', country: 'India', isIndia: true, lat: 25.3176, lng: 82.9739, category: 'Spiritual', bestMonths: 'Oct - Mar', avgDailyInr: 2400, avgDailyUsd: 29, highlights: ['Dashashwamedh Ghat Aarti', 'Kashi Vishwanath', 'Sarnath', 'Sunrise Boat Ride'] },
+  { id: 'ayodhya', name: 'Ayodhya', stateOrRegion: 'Uttar Pradesh', country: 'India', isIndia: true, lat: 26.7922, lng: 82.1998, category: 'Spiritual', bestMonths: 'Oct - Mar', avgDailyInr: 2300, avgDailyUsd: 28, highlights: ['Ram Janmabhoomi', 'Saryu Ghat', 'Hanuman Garhi'] },
+  { id: 'rishikesh', name: 'Rishikesh', stateOrRegion: 'Uttarakhand', country: 'India', isIndia: true, lat: 30.0869, lng: 78.2676, category: 'Spiritual', bestMonths: 'Sep - Jun', avgDailyInr: 2500, avgDailyUsd: 30, highlights: ['River Rafting', 'Triveni Ghat Aarti', 'Lakshman Jhula', 'Beatles Ashram'] },
+  { id: 'nainital', name: 'Nainital', stateOrRegion: 'Uttarakhand', country: 'India', isIndia: true, lat: 29.3919, lng: 79.4542, category: 'Mountain', bestMonths: 'Mar - Jun', avgDailyInr: 3000, avgDailyUsd: 36, highlights: ['Naini Lake', 'Snow View Point', 'Naina Devi Temple'] },
+  { id: 'mussoorie', name: 'Mussoorie', stateOrRegion: 'Uttarakhand', country: 'India', isIndia: true, lat: 30.4598, lng: 78.0644, category: 'Mountain', bestMonths: 'Mar - Jun', avgDailyInr: 3100, avgDailyUsd: 37, highlights: ['Kempty Falls', 'Mall Road', 'Gun Hill', 'Landour'] },
+  { id: 'manali', name: 'Manali', stateOrRegion: 'Himachal Pradesh', country: 'India', isIndia: true, lat: 32.2432, lng: 77.1892, category: 'Mountain', bestMonths: 'Oct - Jun', avgDailyInr: 3100, avgDailyUsd: 37, highlights: ['Solang Valley', 'Atal Tunnel', 'Rohtang Pass', 'Old Manali', 'Hadimba Temple'] },
+  { id: 'shimla', name: 'Shimla', stateOrRegion: 'Himachal Pradesh', country: 'India', isIndia: true, lat: 31.1048, lng: 77.1734, category: 'Mountain', bestMonths: 'Mar - Jun', avgDailyInr: 3000, avgDailyUsd: 36, highlights: ['The Ridge', 'Kalka-Shimla Toy Train', 'Jakhu Temple', 'Kufri'] },
+  { id: 'kasol', name: 'Kasol & Kheerganga', stateOrRegion: 'Himachal Pradesh', country: 'India', isIndia: true, lat: 32.0100, lng: 77.3150, category: 'Mountain', bestMonths: 'Mar - Jun', avgDailyInr: 2100, avgDailyUsd: 25, highlights: ['Parvati River', 'Kheerganga Trek', 'Tosh Village', 'Chalal Trail'] },
+  { id: 'dharamshala', name: 'Dharamshala & McLeod Ganj', stateOrRegion: 'Himachal Pradesh', country: 'India', isIndia: true, lat: 32.2190, lng: 76.3234, category: 'Mountain', bestMonths: 'Mar - Jun', avgDailyInr: 2700, avgDailyUsd: 32, highlights: ['Triund Trek', 'Namgyal Monastery', 'Bhagsu Waterfall'] },
+  { id: 'ladakh', name: 'Leh Ladakh', stateOrRegion: 'Ladakh', country: 'India', isIndia: true, lat: 34.1526, lng: 77.5771, category: 'Mountain', bestMonths: 'May - Sep', avgDailyInr: 4000, avgDailyUsd: 48, highlights: ['Pangong Tso Lake', 'Nubra Valley', 'Khardung La', 'Shanti Stupa'] },
+  { id: 'srinagar', name: 'Srinagar & Kashmir', stateOrRegion: 'Jammu & Kashmir', country: 'India', isIndia: true, lat: 34.0837, lng: 74.7973, category: 'Mountain', bestMonths: 'Apr - Oct', avgDailyInr: 3800, avgDailyUsd: 46, highlights: ['Dal Lake Shikara', 'Gulmarg Gondola', 'Pahalgam', 'Mughal Gardens'] },
+  { id: 'amritsar', name: 'Amritsar', stateOrRegion: 'Punjab', country: 'India', isIndia: true, lat: 31.6340, lng: 74.8723, category: 'Spiritual', bestMonths: 'Oct - Mar', avgDailyInr: 2500, avgDailyUsd: 30, highlights: ['Golden Temple', 'Wagah Border', 'Jallianwala Bagh'] },
+  { id: 'kolkata', name: 'Kolkata', stateOrRegion: 'West Bengal', country: 'India', isIndia: true, lat: 22.5726, lng: 88.3639, category: 'Metro', bestMonths: 'Oct - Mar', avgDailyInr: 2800, avgDailyUsd: 34, highlights: ['Victoria Memorial', 'Howrah Bridge', 'Park Street', 'Dakshineswar'] },
+  { id: 'darjeeling', name: 'Darjeeling', stateOrRegion: 'West Bengal', country: 'India', isIndia: true, lat: 27.0410, lng: 88.2663, category: 'Mountain', bestMonths: 'Mar - May', avgDailyInr: 2900, avgDailyUsd: 35, highlights: ['Tiger Hill Sunrise', 'Darjeeling Himalayan Railway', 'Happy Valley Tea Estate'] },
+  { id: 'gangtok', name: 'Gangtok', stateOrRegion: 'Sikkim', country: 'India', isIndia: true, lat: 27.3314, lng: 88.6138, category: 'Mountain', bestMonths: 'Mar - Jun', avgDailyInr: 3200, avgDailyUsd: 38, highlights: ['Tsomgo Lake', 'Nathula Pass', 'MG Marg', 'Rumtek Monastery'] },
+  { id: 'shillong', name: 'Shillong & Cherrapunji', stateOrRegion: 'Meghalaya', country: 'India', isIndia: true, lat: 25.5788, lng: 91.8933, category: 'Nature', bestMonths: 'Oct - May', avgDailyInr: 3000, avgDailyUsd: 36, highlights: ['Double Decker Living Root Bridge', 'Dawki River', 'Nohkalikai Falls'] },
+  { id: 'andaman', name: 'Andaman & Nicobar Islands', stateOrRegion: 'Andaman & Nicobar', country: 'India', isIndia: true, lat: 11.6234, lng: 92.7265, category: 'Island', bestMonths: 'Oct - May', avgDailyInr: 4500, avgDailyUsd: 54, highlights: ['Radhanagar Beach', 'Cellular Jail', 'Havelock Scuba Diving', 'Neil Island'] },
+  { id: 'lakshadweep', name: 'Lakshadweep Islands', stateOrRegion: 'Lakshadweep', country: 'India', isIndia: true, lat: 10.5667, lng: 72.6417, category: 'Island', bestMonths: 'Oct - May', avgDailyInr: 5200, avgDailyUsd: 62, highlights: ['Agatti Island', 'Bangaram Lagoon', 'Minicoy'] },
+  { id: 'puri', name: 'Puri & Konark', stateOrRegion: 'Odisha', country: 'India', isIndia: true, lat: 19.8135, lng: 85.8312, category: 'Spiritual', bestMonths: 'Oct - Mar', avgDailyInr: 2300, avgDailyUsd: 28, highlights: ['Jagannath Temple', 'Konark Sun Temple', 'Chilika Lake'] },
+  { id: 'guwahati', name: 'Guwahati & Kaziranga', stateOrRegion: 'Assam', country: 'India', isIndia: true, lat: 26.1445, lng: 91.7362, category: 'Wildlife', bestMonths: 'Nov - Apr', avgDailyInr: 2900, avgDailyUsd: 35, highlights: ['Kamakhya Temple', 'Kaziranga Rhino Safari', 'Brahmaputra Cruise'] },
+
+  // International Hotspots
+  { id: 'santorini', name: 'Santorini', stateOrRegion: 'Cyclades', country: 'Greece', isIndia: false, lat: 36.3932, lng: 25.4615, category: 'Island', bestMonths: 'May - Oct', avgDailyInr: 18500, avgDailyUsd: 220, highlights: ['Oia Sunset', 'Fira Caldera Cliffs', 'Red Beach', 'Volcano Boat Tour'] },
+  { id: 'bali', name: 'Bali', stateOrRegion: 'Indonesia', country: 'Indonesia', isIndia: false, lat: -8.3405, lng: 115.0920, category: 'Island', bestMonths: 'Apr - Oct', avgDailyInr: 8500, avgDailyUsd: 102, highlights: ['Ubud Rice Terraces', 'Uluwatu Cliff Temple', 'Nusa Penida', 'Seminyak'] },
+  { id: 'tokyo', name: 'Tokyo', stateOrRegion: 'Kanto', country: 'Japan', isIndia: false, lat: 35.6762, lng: 139.6503, category: 'Metro', bestMonths: 'Mar - May', avgDailyInr: 14500, avgDailyUsd: 175, highlights: ['Shibuya Crossing', 'Senso-ji Asakusa', 'teamLab Planets', 'Shinjuku'] },
+  { id: 'paris', name: 'Paris', stateOrRegion: 'Île-de-France', country: 'France', isIndia: false, lat: 48.8566, lng: 2.3522, category: 'Heritage', bestMonths: 'Apr - Oct', avgDailyInr: 19000, avgDailyUsd: 228, highlights: ['Eiffel Tower', 'Louvre Museum', 'Montmartre', 'Seine Cruise'] },
+  { id: 'dubai', name: 'Dubai', stateOrRegion: 'Dubai', country: 'UAE', isIndia: false, lat: 25.2048, lng: 55.2708, category: 'Metro', bestMonths: 'Nov - Mar', avgDailyInr: 14000, avgDailyUsd: 168, highlights: ['Burj Khalifa', 'Desert Safari', 'Dubai Marina', 'Museum of the Future'] },
+  { id: 'singapore', name: 'Singapore', stateOrRegion: 'Singapore', country: 'Singapore', isIndia: false, lat: 1.3521, lng: 103.8198, category: 'Metro', bestMonths: 'Year-round', avgDailyInr: 13500, avgDailyUsd: 162, highlights: ['Gardens by the Bay', 'Marina Bay Sands', 'Sentosa Island', 'Jewel Changi'] },
+  { id: 'bangkok', name: 'Bangkok & Phuket', stateOrRegion: 'Thailand', country: 'Thailand', isIndia: false, lat: 13.7563, lng: 100.5018, category: 'Beach', bestMonths: 'Nov - Mar', avgDailyInr: 7500, avgDailyUsd: 90, highlights: ['Grand Palace', 'Phi Phi Islands', 'Floating Markets', 'Chatuchak'] },
+  { id: 'maldives', name: 'Maldives', stateOrRegion: 'Malé Atoll', country: 'Maldives', isIndia: false, lat: 3.2028, lng: 73.2207, category: 'Island', bestMonths: 'Nov - Apr', avgDailyInr: 22000, avgDailyUsd: 265, highlights: ['Overwater Villas', 'Coral Reef Snorkeling', 'Bioluminescent Beach'] },
+  { id: 'london', name: 'London', stateOrRegion: 'England', country: 'United Kingdom', isIndia: false, lat: 51.5072, lng: -0.1276, category: 'Metro', bestMonths: 'May - Sep', avgDailyInr: 19500, avgDailyUsd: 235, highlights: ['Big Ben', 'Tower Bridge', 'British Museum', 'London Eye'] },
+  { id: 'zurich', name: 'Swiss Alps (Interlaken & Zurich)', stateOrRegion: 'Switzerland', country: 'Switzerland', isIndia: false, lat: 46.6863, lng: 7.8632, category: 'Mountain', bestMonths: 'May - Sep', avgDailyInr: 24000, avgDailyUsd: 288, highlights: ['Jungfraujoch', 'Lake Brienz', 'Zermatt Matterhorn'] },
+  { id: 'vietnam', name: 'Hanoi & Ha Long Bay', stateOrRegion: 'Northern Vietnam', country: 'Vietnam', isIndia: false, lat: 21.0278, lng: 105.8342, category: 'Nature', bestMonths: 'Oct - Apr', avgDailyInr: 6800, avgDailyUsd: 82, highlights: ['Ha Long Bay Cruise', 'Old Quarter', 'Ninh Binh', 'Hoi An'] },
+  { id: 'new-york', name: 'New York City', stateOrRegion: 'New York', country: 'USA', isIndia: false, lat: 40.7128, lng: -74.0060, category: 'Metro', bestMonths: 'Apr - Oct', avgDailyInr: 23000, avgDailyUsd: 275, highlights: ['Central Park', 'Times Square', 'Statue of Liberty', 'Brooklyn Bridge'] }
+];
+
+export function searchCatalogPlaces(query: string, limit = 8): CatalogPlace[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return PLACES_CATALOG.slice(0, limit);
+  return PLACES_CATALOG.filter(
+    (p) =>
+      p.name.toLowerCase().includes(q) ||
+      p.stateOrRegion.toLowerCase().includes(q) ||
+      p.country.toLowerCase().includes(q) ||
+      p.category.toLowerCase().includes(q) ||
+      p.highlights.some((h) => h.toLowerCase().includes(q))
+  ).slice(0, limit);
+}

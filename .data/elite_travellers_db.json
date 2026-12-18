@@ -1,0 +1,361 @@
+{
+  "users": [],
+  "trips": [
+    {
+      "id": "demo-trip-goa",
+      "userId": "guest",
+      "title": "Nellore to Goa Friends Escape (Demo)",
+      "origin": "Nellore",
+      "destination": "Goa",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-29",
+      "days": 4,
+      "travellers": 4,
+      "budgetTier": "mid",
+      "budgetCap": 68000,
+      "currency": "INR",
+      "createdAt": "2026-12-18T06:46:22.238Z",
+      "planData": {
+        "summary": "Balanced 4-day coastal & heritage escape from Nellore to Goa for 4 friends under ₹68,000 total (₹17,000 per person) including trains/buses, beach stays, scooters, and fort sunsets.",
+        "agentTrace": [
+          {
+            "agent": "Travel Assistant Agent",
+            "status": "Completed",
+            "note": "Parsed 4-day Nellore → Goa group trip for 4 travellers in INR."
+          },
+          {
+            "agent": "Flight Agent",
+            "status": "Completed",
+            "note": "Checked Tirupati/Chennai → Goa Mopa/Dabolim flight bands & official carrier links."
+          },
+          {
+            "agent": "Train Agent",
+            "status": "Completed",
+            "note": "Mapped Nellore/Vijayawada rail connectors to Madgaon (MAO) via IRCTC."
+          },
+          {
+            "agent": "Bus Agent",
+            "status": "Completed",
+            "note": "Mapped AC Sleeper options via Hyderabad/Bengaluru on RedBus."
+          },
+          {
+            "agent": "Car Rental Agent",
+            "status": "Completed",
+            "note": "Estimated hatchback/SUV rental & local scooter options."
+          },
+          {
+            "agent": "Hotel Agent",
+            "status": "Completed",
+            "note": "Selected budget-friendly beach cottages & mid-range resorts."
+          },
+          {
+            "agent": "Itinerary Agent",
+            "status": "Completed",
+            "note": "Built North Goa, South Goa & Dudhsagar balanced 4-day plan."
+          },
+          {
+            "agent": "Budget Agent",
+            "status": "Completed",
+            "note": "Verified total stays within ₹68,000 (₹17,000/person)."
+          },
+          {
+            "agent": "Group Preference Agent",
+            "status": "Completed",
+            "note": "Blended beach relaxation, trekking, and sightseeing."
+          },
+          {
+            "agent": "Map Agent",
+            "status": "Completed",
+            "note": "Plotted Calangute, Chapora, Fontainhas & Palolem coordinates."
+          },
+          {
+            "agent": "Recommendation Agent",
+            "status": "Completed",
+            "note": "Compiled final actionable plan with official links."
+          }
+        ],
+        "highlights": [
+          "Baga & Anjuna Sunset",
+          "Chapora Fort & Aguada",
+          "Fontainhas Latin Quarter",
+          "Palolem Kayak & Beach"
+        ],
+        "days": [
+          {
+            "day": 1,
+            "title": "Arrival & North Goa Coastal Warmup",
+            "estimatedDayCost": 14800,
+            "stops": [
+              {
+                "time": "09:30",
+                "title": "Check-in near Calangute / Candolim",
+                "category": "Stay",
+                "note": "Drop luggage and rent 2-wheelers or hatchback",
+                "lat": 15.5439,
+                "lng": 73.7553
+              },
+              {
+                "time": "13:00",
+                "title": "Goan Thali Lunch at Souza Lobo / Local Shack",
+                "category": "Food",
+                "note": "Authentic coastal lunch within ₹350–₹550/person",
+                "lat": 15.5494,
+                "lng": 73.7535
+              },
+              {
+                "time": "17:00",
+                "title": "Chapora Fort & Vagator Sunset",
+                "category": "Sightseeing",
+                "note": "Panoramic Arabian Sea cliffs",
+                "lat": 15.6061,
+                "lng": 73.7367
+              }
+            ]
+          },
+          {
+            "day": 2,
+            "title": "Forts, Water Sports & Anjuna Markets",
+            "estimatedDayCost": 17600,
+            "stops": [
+              {
+                "time": "09:00",
+                "title": "Fort Aguada & Sinquerim Lighthouse",
+                "category": "Heritage",
+                "note": "17th-century Portuguese fort views",
+                "lat": 15.4922,
+                "lng": 73.7737
+              },
+              {
+                "time": "14:30",
+                "title": "Baga Beach Parasailing & Jet Ski",
+                "category": "Adventure",
+                "note": "Negotiate combo packages in INR",
+                "lat": 15.5553,
+                "lng": 73.7517
+              },
+              {
+                "time": "19:30",
+                "title": "Anjuna Night Market & Live Music",
+                "category": "Culture",
+                "note": "Street food, crafts, and music",
+                "lat": 15.5736,
+                "lng": 73.7407
+              }
+            ]
+          },
+          {
+            "day": 3,
+            "title": "Old Goa Heritage & Fontainhas Walk",
+            "estimatedDayCost": 15200,
+            "stops": [
+              {
+                "time": "10:00",
+                "title": "Basilica of Bom Jesus (Old Goa)",
+                "category": "Heritage",
+                "note": "UNESCO World Heritage landmark",
+                "lat": 15.5009,
+                "lng": 73.9116
+              },
+              {
+                "time": "13:30",
+                "title": "Panjim Fontainhas Latin Quarter",
+                "category": "Sightseeing",
+                "note": "Colorful Portuguese lanes & bakeries",
+                "lat": 15.4966,
+                "lng": 73.8295
+              },
+              {
+                "time": "17:30",
+                "title": "Mandovi River Sunset Ferry & Miramar",
+                "category": "Leisure",
+                "note": "Evening promenade along the Mandovi",
+                "lat": 15.482,
+                "lng": 73.807
+              }
+            ]
+          },
+          {
+            "day": 4,
+            "title": "South Goa Serenity & Departure",
+            "estimatedDayCost": 14400,
+            "stops": [
+              {
+                "time": "08:30",
+                "title": "Palolem Beach Kayaking",
+                "category": "Beach",
+                "note": "Calm crescent bay ideal for kayaking",
+                "lat": 15.01,
+                "lng": 74.0232
+              },
+              {
+                "time": "12:30",
+                "title": "Cabo de Rama Cliff Viewpoint",
+                "category": "Adventure",
+                "note": "Dramatic cliffside fort above the ocean",
+                "lat": 15.0883,
+                "lng": 73.9206
+              },
+              {
+                "time": "18:00",
+                "title": "Madgaon Junction / Airport Return",
+                "category": "Transit",
+                "note": "Board overnight train/bus or evening flight",
+                "lat": 15.2696,
+                "lng": 73.9698
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "grp-goa-squad",
+      "name": "Goa Squad — Nellore Crew (Demo)",
+      "inviteCode": "ELITE-GOA4",
+      "destination": "Goa, India",
+      "currency": "INR",
+      "createdAt": "2026-12-18T06:46:22.239Z",
+      "members": [
+        {
+          "userId": "m1",
+          "name": "Aarav",
+          "avatarColor": "#7138F5",
+          "likes": [
+            "Adventure",
+            "Trekking",
+            "Forts"
+          ],
+          "dislikes": [
+            "Expensive clubs"
+          ],
+          "budgetPreference": 15000,
+          "role": "admin"
+        },
+        {
+          "userId": "m2",
+          "name": "Diya",
+          "avatarColor": "#EC4899",
+          "likes": [
+            "Beaches",
+            "Cafes",
+            "Kayaking"
+          ],
+          "dislikes": [
+            "Long overnight walks"
+          ],
+          "budgetPreference": 18000,
+          "role": "member"
+        },
+        {
+          "userId": "m3",
+          "name": "Karthik",
+          "avatarColor": "#10B981",
+          "likes": [
+            "Budget-friendly",
+            "Street food",
+            "Trains"
+          ],
+          "dislikes": [
+            "Luxury resorts"
+          ],
+          "budgetPreference": 12000,
+          "role": "member"
+        },
+        {
+          "userId": "m4",
+          "name": "Meera",
+          "avatarColor": "#F59E0B",
+          "likes": [
+            "Sightseeing",
+            "Heritage",
+            "Photography"
+          ],
+          "dislikes": [
+            "Rushed schedules"
+          ],
+          "budgetPreference": 16000,
+          "role": "member"
+        }
+      ],
+      "messages": [
+        {
+          "id": "msg-1",
+          "senderId": "m1",
+          "senderName": "Aarav",
+          "isAi": false,
+          "text": "Hey team! Planning our 4-day Nellore to Goa trip. Drop your preferences and budget in INR!",
+          "timestamp": "2026-12-18T05:46:22.239Z"
+        },
+        {
+          "id": "msg-2",
+          "senderId": "m2",
+          "senderName": "Diya",
+          "isAi": false,
+          "text": "I prefer beaches and kayaking at Palolem! Budget around ₹18,000.",
+          "timestamp": "2026-12-18T06:06:22.239Z"
+        },
+        {
+          "id": "msg-3",
+          "senderId": "m3",
+          "senderName": "Karthik",
+          "isAi": false,
+          "text": "Let us keep it budget-friendly around ₹12,000–₹15,000 per person via IRCTC train or RedBus sleeper.",
+          "timestamp": "2026-12-18T06:26:22.239Z"
+        },
+        {
+          "id": "msg-6620638b",
+          "senderId": "guest-member",
+          "senderName": "Traveller",
+          "isAi": false,
+          "text": "Let us book Vande Bharat or RedBus sleeper!",
+          "timestamp": "2026-12-18T06:48:24.715Z"
+        },
+        {
+          "id": "msg-270649de",
+          "senderId": "guest-member",
+          "senderName": "Traveller",
+          "isAi": false,
+          "text": "Let us book Vande Bharat or RedBus sleeper!",
+          "timestamp": "2026-12-18T06:49:46.258Z"
+        }
+      ],
+      "polls": [
+        {
+          "id": "poll-1",
+          "question": "Which stay area should we lock for 3 nights?",
+          "category": "hotel",
+          "createdBy": "Aarav",
+          "options": [
+            {
+              "id": "opt-1",
+              "label": "North Goa Hostels & Cottages (Anjuna)",
+              "votes": [
+                "m1",
+                "m3",
+                "guest-member"
+              ]
+            },
+            {
+              "id": "opt-2",
+              "label": "South Goa Beachfront Cabins (Palolem)",
+              "votes": [
+                "m2"
+              ]
+            },
+            {
+              "id": "opt-3",
+              "label": "Split: 2 nights North + 1 night South",
+              "votes": [
+                "m4"
+              ]
+            }
+          ]
+        }
+      ],
+      "liveLocations": {}
+    }
+  ],
+  "chatThreads": {}
+}

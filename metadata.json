@@ -1,0 +1,6 @@
+{
+  "name": "ELITE TRAVELLERS",
+  "description": "AI-powered multi-agent travel planning platform with real-time group chat, INR-aware budget planner, multimodal transport links, and Google Maps satellite explorer.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,114 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle glassmorphism and animations matching the exact reference design */
+.glass-panel {
+  background: rgba(14, 19, 44, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.glass-card {
+  background: rgba(15, 20, 46, 0.68);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(181, 138, 255, 0.18);
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease, background 200ms ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(181, 138, 255, 0.45);
+  background: rgba(20, 26, 58, 0.8);
+}
+
+.light-surface-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(113, 56, 245, 0.14);
+}
+
+.purple-gradient-btn {
+  background: linear-gradient(135deg, #7138F5 0%, #9059FF 55%, #B58AFF 100%);
+  box-shadow: 0 8px 28px rgba(113, 56, 245, 0.42);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms ease, filter 180ms ease;
+}
+
+.purple-gradient-btn:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 10px 34px rgba(113, 56, 245, 0.6);
+  transform: translateY(-1px);
+}
+
+.purple-gradient-btn:active {
+  transform: translateY(0);
+}
+
+.hero-gradient-text {
+  background: linear-gradient(90deg, #9867FF 0%, #B58AFF 48%, #8F54FF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes airplaneFloat {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(-6deg);
+  }
+  50% {
+    transform: translate(6px, -7px) rotate(-2deg);
+  }
+}
+
+.animate-airplane {
+  animation: airplaneFloat 4.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-airplane {
+    animation: none;
+  }
+  .glass-card {
+    transition: none;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(181, 138, 255, 0.28);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(181, 138, 255, 0.5);
+}
